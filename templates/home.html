@@ -7,15 +7,12 @@
   {{ content.intro | paragraphs }}
 </div>
 {# id matches children[].anchor for this block in site.yaml. #}
-<h2 id="research-lines">{{ content.lines_heading }}</h2>
-<ul class="line-list">
-  {% for line in content.lines %}
-  <li>
-    <div>
-      <h3>{{ line.title }}</h3>
-      <p>{{ line.text }}</p>
-    </div>
-  </li>
-  {% endfor %}
-</ul>
+<section class="subsection">
+  <h2 id="our-mission">{{content.mission_heading}}</h2>
+  {{content.mission_text | paragraphs}}
+</section>
+<section class="subsection">
+  <h2 id="who-we-are">{{content.who_we_are_heading}}</h2>
+  {{content.who_we_are_text | paragraphs}}
+</section>
 {% endblock %}

@@ -8,11 +8,7 @@ intro: |
   This text is a placeholder. Use a few sentences to say what the group studies, which faculty it belongs to, and why the work matters.
 
   A blank line starts a new paragraph. The page layout stays the same.
-lines_heading: Research lines
-lines:
-  - title: First research line
-    text: Short placeholder description. Replace it with a real line of work.
-  - title: Second research line
-    text: Each item in this list is one block. Adding an item adds a block to the page.
-  - title: Third research line
-    text: Removing an item removes that block from the site, without editing the layout.
+mission_heading: mission
+mission_text: Our mission is...
+who_we_are_heading: who whe are
+who_we_are_text: ComSCIAM is

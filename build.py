@@ -48,8 +48,10 @@ REQUIRED_BY_LAYOUT = {
         "heading",
         "tagline",
         "intro",
-        "lines_heading",
-        "lines",
+        "mission_heading",
+        "mission_text",
+        "who_we_are_heading",
+        "who_we_are_text",
     ],
     "researchers.html": [
         "title",
@@ -378,9 +380,9 @@ def main() -> None:
             if layout not in REQUIRED_BY_LAYOUT:
                 fail(f"no required-field list for layout {layout}")
             require_keys(content, REQUIRED_BY_LAYOUT[layout], label)
-            if layout == "home.html":
-                for index, line in enumerate(content["lines"], start=1):
-                    require_keys(line, AREA_FIELDS, f"{label} line {index}")
+#            if layout == "home.html":
+                # for index, line in enumerate(content["lines"], start=1):
+                #     require_keys(line, AREA_FIELDS, f"{label} line {index}")
             if layout == "researchers.html":
                 content["people"] = people_for_language(researcher_records, content["roles"], label)
             if layout == "publications.html":
@@ -413,13 +415,13 @@ def main() -> None:
             ],
             "publications",
         )
-    if "home" in page_id_set:
-        line_counts = [
-            (lang_id, len(bundle["pages"]["home"]["lines"]))
-            for lang_id, bundle in loaded.items()
-        ]
-        if len({count for _, count in line_counts}) != 1:
-            fail(f"home research lines differ by language: {line_counts}")
+    # if "home" in page_id_set:
+    #     line_counts = [
+    #         (lang_id, len(bundle["pages"]["home"]["lines"]))
+    #         for lang_id, bundle in loaded.items()
+    #     ]
+        # if len({count for _, count in line_counts}) != 1:
+        #     fail(f"home research lines differ by language: {line_counts}")
 
     if OUTPUT.exists():
         shutil.rmtree(OUTPUT)

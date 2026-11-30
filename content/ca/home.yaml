@@ -8,11 +8,7 @@ intro: |
   Aquest text és provisional. Presenta el grup en unes poques frases: què estudia, a quina facultat s'adscriu i per què importa.
 
   Un paràgraf nou comença després d'una línia en blanc. El disseny de la pàgina no canvia.
-lines_heading: Línies de recerca
-lines:
-  - title: Primera línia de recerca
-    text: Descripció breu i provisional. Substitueix-la per una línia real del grup.
-  - title: Segona línia de recerca
-    text: Cada element d'aquesta llista és un apartat. Afegir-ne un fa aparèixer un bloc nou a la pàgina.
-  - title: Tercera línia de recerca
-    text: Esborrar un element treu aquest apartat de la web, sense tocar el disseny.
+mission_heading: missió
+mission_text: la nostra missió es...
+who_we_are_heading: qui som
+who_we_are_text: El ComSCIAM és

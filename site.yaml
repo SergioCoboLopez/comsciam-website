@@ -6,7 +6,7 @@ name: ComSCIAM
 
 # Palette name. Must match a block in assets/css/palettes.css.
 # Choices shipped with the prototype: comsciam, urv, sea
-palette: sea
+palette: urv
 
 # Used for the language-alternate links. Navigation itself uses relative links,
 # so the pages work on your computer and on GitHub Pages.
@@ -18,6 +18,15 @@ phone: "+34 000 000 000"
 logos:
   group: assets/logos/comsciam.svg
   university: assets/logos/urv.svg
+
+# Footer column. Replace the addresses when the group has its own accounts.
+social:
+  - label: X
+    url: https://x.com/
+  - label: LinkedIn
+    url: https://www.linkedin.com/
+  - label: Bluesky
+    url: https://bsky.app/
 
 languages:
   - id: ca

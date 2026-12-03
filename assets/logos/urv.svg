@@ -1,6 +1,7 @@
-<!-- Replace this file with the official URV logo if the group is allowed to use it.
+<!-- Placeholder mark. Replace this file with the official URV logo when the group may use it.
      Keep the file name urv.svg, or change logos.university in site.yaml. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 48" role="img" aria-label="URV">
-  <rect x="0.5" y="0.5" width="167" height="47" fill="#ffffff" stroke="#1a1a1a"/>
-  <text x="84" y="31" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1a1a1a">URV</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 96" role="img" aria-label="URV">
+  <path d="M6 4h68v54L40 92 6 58V4z" fill="#941f2c"/>
+  <path d="M14 12h52v42L40 78 14 54V12z" fill="#ffffff"/>
+  <text x="40" y="46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#941f2c">URV</text>
 </svg>

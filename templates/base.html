@@ -9,6 +9,9 @@
   <title>{{ content.title }} · {{ site.name }}</title>
   <meta name="description" content="{{ content.meta_description }}">
   <link rel="icon" href="{{ asset(site.logos.group) }}" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:ital,wght@0,400;0,700;1,400&display=swap">
   <link rel="stylesheet" href="{{ asset('assets/css/palettes.css') }}">
   <link rel="stylesheet" href="{{ asset('assets/css/site.css') }}">
   {% for alt in alternates %}
@@ -18,13 +21,16 @@
 </head>
 <body data-palette="{{ site.palette }}">
   <a class="skip" href="#content">{{ ui.skip }}</a>
-  <div class="topbar"></div>
   <header class="site-header">
-    <div class="wrap utility">
-      <a class="university-link" href="https://www.urv.cat/">
-        <img src="{{ asset(site.logos.university) }}" alt="{{ ui.logo_university_alt }}" height="48">
-      </a>
-      <nav aria-label="{{ ui.language_label }}">
+    <div class="wrap masthead">
+      <div class="brand">
+        <a class="university" href="https://www.urv.cat/">
+          <img src="{{ asset(site.logos.university) }}" alt="" width="72" height="86">
+          <span class="university-name">{{ ui.logo_university_alt }}</span>
+        </a>
+        <p class="group-name">{{ site.name }}</p>
+      </div>
+      <nav class="lang-nav" aria-label="{{ ui.language_label }}">
         <ul class="lang-switch">
           {% for alt in alternates %}
           <li>
@@ -34,19 +40,12 @@
         </ul>
       </nav>
     </div>
-    <div class="wrap identity">
-      <img class="logo-group" src="{{ asset(site.logos.group) }}" alt="" width="72" height="72">
-      <div>
-        <p class="group-name">{{ site.name }}</p>
-        <p class="group-full">{{ ui.full_name }}</p>
-      </div>
-    </div>
     <nav class="site-nav" aria-label="{{ ui.menu_label }}">
       <div class="wrap">
         <ul class="menu">
           {% for item in nav %}
           <li class="menu-item{% if item.open %} is-open{% endif %}">
-            <a href="{{ item.href }}" {% if item.current %}aria-current="page"{% endif %}>{{ item.label }}{% if item.children %} <span class="submenu-mark" aria-hidden="true">▾</span>{% endif %}</a>
+            <a href="{{ item.href }}" {% if item.current %}aria-current="page"{% endif %}>{{ item.label }}</a>
             {% if item.children %}
             <ul class="submenu">
               {% for child in item.children %}
@@ -62,31 +61,40 @@
       </div>
     </nav>
   </header>
+  <div class="page-banner"></div>
   <main id="content" class="wrap">
     {% block main %}{% endblock %}
   </main>
   <footer class="site-footer">
-    <div class="wrap footer-grid">
-      <section>
-        <h2>{{ site.name }}</h2>
-        <p>{{ ui.full_name }}</p>
-      </section>
-      <section>
-        <h2>{{ ui.footer.contact }}</h2>
-        <address>
-          {% for line in ui.address %}
-          {{ line }}<br>
-          {% endfor %}
-          <a href="mailto:{{ site.email }}">{{ site.email }}</a><br>
-          {{ site.phone }}
-        </address>
-      </section>
-      <section>
-        <h2>{{ ui.footer.university }}</h2>
-        <p><a href="https://www.urv.cat/">Universitat Rovira i Virgili</a></p>
-      </section>
+    <div class="footer-band">
+      <div class="wrap footer-grid">
+        <section>
+          <h2>{{ ui.footer.contact }}</h2>
+          <address>
+            {% for line in ui.address %}
+            {{ line }}<br>
+            {% endfor %}
+            <a href="mailto:{{ site.email }}">{{ site.email }}</a><br>
+            {{ site.phone }}
+          </address>
+        </section>
+        <section>
+          <h2>{{ site.name }}</h2>
+          <p>{{ ui.full_name }}</p>
+        </section>
+        <section>
+          <h2>{{ ui.footer.social }}</h2>
+          {% if site.social %}
+          <ul class="social-links">
+            {% for item in site.social %}
+            <li><a href="{{ item.url }}">{{ item.label }}</a></li>
+            {% endfor %}
+          </ul>
+          {% endif %}
+        </section>
+      </div>
     </div>
-    <p class="legal wrap">© {{ year }} {{ site.name }}</p>
+    <p class="legal wrap">© {{ year }} {{ ui.logo_university_alt }}</p>
   </footer>
 </body>
 </html>

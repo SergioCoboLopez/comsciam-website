@@ -7,49 +7,55 @@
   --color-accent: #0e6b6b;
   --color-accent-dark: #0a4a4a;
   --color-bg: #ffffff;
-  --color-text: #1c1c1c;
+  --color-text: #333333;
+  --color-heading: #222222;
   --color-muted: #5c6565;
   --color-link: #0c5c5c;
-  --color-nav-text: #1c1c1c;
+  --color-nav-text: #333333;
   --color-nav-active: #0e6b6b;
-  --color-line: #d5d5d5;
+  --color-nav-border: #666666;
+  --color-line: #dddddd;
   --color-mark: #0e6b6b;
-  --color-topbar: #0e6b6b;
+  --color-footer-mid: #1d5555;
   --color-footer-bg: #143838;
-  --color-footer-text: #e7f1f1;
-  --color-surface: #f3f6f6;
+  --color-footer-text: #ffffff;
+  --color-surface: #eeeeee;
 }
 
 [data-palette="urv"] {
-  --color-accent: #c8102e;
-  --color-accent-dark: #8e0b20;
+  --color-accent: #941f2c;
+  --color-accent-dark: #7a1a28;
   --color-bg: #ffffff;
-  --color-text: #1a1a1a;
-  --color-muted: #5a5a5a;
-  --color-link: #a10d24;
-  --color-nav-text: #1a1a1a;
-  --color-nav-active: #c8102e;
-  --color-line: #d5d5d5;
-  --color-mark: #c8102e;
-  --color-topbar: #c8102e;
-  --color-footer-bg: #1a1a1a;
-  --color-footer-text: #f3f3f3;
-  --color-surface: #f6f6f6;
+  --color-text: #333333;
+  --color-heading: #222222;
+  --color-muted: #666666;
+  --color-link: #941f2c;
+  --color-nav-text: #333333;
+  --color-nav-active: #941f2c;
+  --color-nav-border: #666666;
+  --color-line: #dddddd;
+  --color-mark: #941f2c;
+  --color-footer-mid: #a1253a;
+  --color-footer-bg: #5f0f11;
+  --color-footer-text: #ffffff;
+  --color-surface: #eeeeee;
 }
 
 [data-palette="sea"] {
   --color-accent: #1d4e89;
   --color-accent-dark: #163e6c;
   --color-bg: #ffffff;
-  --color-text: #1c2430;
+  --color-text: #333333;
+  --color-heading: #222222;
   --color-muted: #5c6775;
   --color-link: #1d4e89;
-  --color-nav-text: #1c2430;
+  --color-nav-text: #333333;
   --color-nav-active: #1d4e89;
-  --color-line: #d5d5d5;
+  --color-nav-border: #666666;
+  --color-line: #dddddd;
   --color-mark: #1d4e89;
-  --color-topbar: #1d4e89;
+  --color-footer-mid: #1d4e89;
   --color-footer-bg: #163e6c;
-  --color-footer-text: #e8eef6;
-  --color-surface: #f3f6fa;
+  --color-footer-text: #ffffff;
+  --color-surface: #eeeeee;
 }
